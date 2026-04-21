@@ -1,0 +1,16 @@
+
+[mgr]
+# : Manager {{{
+
+# Border
+
+
+# : }}}
+#
+[filetype]
+rules = [
+  {url = "*/", fg = '#9400d3'},
+  {name = "*/", fg = '#9400d3'},
+  {url = "*", fg = '#b2b2b2'},
+  {name = "*", fg = '#b2b2b2'}
+]
